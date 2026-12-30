@@ -1,0 +1,5 @@
+CAPS_WORD_ENABLE = yes
+COMBO_ENABLE = no
+BOOTLOADER = atmel-dfu
+VIA_ENABLE = yes
+CONSOLE_ENABLE = yes

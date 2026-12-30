@@ -68,6 +68,7 @@ const uint16_t PROGMEM encoder_map[][NUM_ENCODERS][NUM_DIRECTIONS] = {
 #endif // defined(ENCODER_ENABLE) && defined(ENCODER_MAP_ENABLE)
 
 
+#if defined(COMBO_ENABLE)
 const uint16_t PROGMEM kc_we[] = {KC_W, KC_E, COMBO_END};
 const uint16_t PROGMEM kc_io[] = {KC_I, KC_O, COMBO_END};
 const uint16_t PROGMEM kc_xc[] = {KC_X, KC_C, COMBO_END};
@@ -76,3 +77,4 @@ combo_t key_combos[] = {
     // COMBO(kc_io, KC_BSPC),
     // COMBO(kc_xc, KC_TAB),
 };
+#endif /* COMBO_ENABLE */
